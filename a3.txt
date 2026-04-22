@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 byeee --> modify in c4 
+=======
+heloe --> modify in feature -1a 
+>>>>>>> feature-1a
