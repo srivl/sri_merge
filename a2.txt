@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 hiii
 byeee --> modify in c4 
 byeeee -- modify in feature-1 
+=======
+hiii 
+avidly --> modify in feature-2
+>>>>>>> feature-2
